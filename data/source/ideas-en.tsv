@@ -1,0 +1,101 @@
+# English one-line summaries for the EN view (written 2026-11-25; neutral rewrite of the sheet descriptions).
+# Columns: English title (must match the sheet)<TAB>English one-line summary
+# Rules: say what the tool does; no statistics, prices, savings or result claims.
+Medical Bill Audit	AI that checks hospital bills for duplicate or unusual charges and helps draft a query letter.
+Insurance Claim Max	AI that reads your policy, prepares documents and plans the conversation when you file an insurance claim.
+Contractor Bid Check	AI that breaks down renovation quotes, compares contractors and suggests questions to ask.
+Warranty Enforcer	AI that reviews warranty terms and drafts a request asking the seller to honour them.
+Vet Bill Audit	AI that explains vet clinic bills and suggests questions or alternatives to consider.
+Moving Quote Guard	AI that reviews moving-company quotes and flags warning signs before you book.
+Gym Cancel Bot	AI that reads membership terms and prepares the steps and messages to cancel.
+Price Error Hunter	AI that compares receipts with advertised prices and helps request refunds for price errors.
+Airline Compensation Bot	AI that checks whether a delayed or cancelled flight qualifies for compensation and helps file the claim.
+Salary Negotiator	AI that helps you prepare data and practise before negotiating a salary or job offer.
+Freelance Rate Coach	AI that helps freelancers scope projects and set prices they can explain.
+Debt Settlement Coach	AI that helps organise debts, prepare information and plan a settlement conversation with creditors.
+Property Tax Appeal	AI that gathers comparable data and drafts an appeal when a property assessment looks too high.
+Severance Max	AI that helps you prepare points and plan a severance negotiation.
+Commission Negotiator	AI that helps home sellers understand agent commissions and prepare to negotiate.
+Wedding Vendor Nego	AI that helps couples compare and negotiate with wedding vendors.
+Influencer Rate Card	AI that helps creators estimate and set prices for brand deals.
+B2B Price Intel	AI that helps small businesses compare what they pay suppliers with market prices.
+Appeal Letter Pro	AI that drafts appeal letters when a claim, loan or benefit request is denied.
+Tenant Rights Bot	AI that helps tenants understand their rights under local law and their lease.
+Small Claims Coach	AI that helps prepare documents and a clear story for a small claims case you file yourself.
+Credit Dispute Wizard	AI that reviews credit reports and drafts requests to correct errors.
+Eviction Defender	AI that helps tenants check eviction procedures and prepare a response.
+DIY Legal Check	AI that checks self-prepared legal documents for mistakes before filing.
+Data Broker Removal	AI that finds where your personal data is published and sends removal requests.
+Unemployment Appeal	AI that helps prepare an appeal when an unemployment benefit claim is denied.
+Security Deposit Max	AI that helps tenants gather evidence and draft a request to get a deposit back.
+Lease Review Bot	AI that reads a lease and points out unfair clauses or points to negotiate before signing.
+Fine Print Decoder	AI that summarises long terms and conditions so you know what you are agreeing to.
+Franchise Due Diligence	AI that reads franchise documents and flags risks before you invest.
+Commercial Lease Review	AI that helps small business owners read a commercial lease and prepare negotiation points.
+Startup Term Sheet Decoder	AI that helps founders understand the terms in an investor term sheet.
+Co Founder Agreement	AI that helps co-founders discuss equity and roles and draft an agreement early.
+Consulting Proposal Pro	AI that helps consultants price their work and write clear proposals.
+Patent Prelim Search	AI that searches for similar patents before you talk to an expert.
+Small Biz Insurance Audit	AI that helps small businesses check whether their insurance cover is too much or too little.
+SaaS Contract Review	AI that reads software subscription contracts and points out terms to negotiate.
+RestaurantPOS Negotiator	AI that helps restaurants compare POS and payment-processing fees and prepare to negotiate.
+Wholesale Negotiator	AI that helps small retailers prepare to negotiate prices and terms with suppliers.
+Divorce Prep Tool	AI that helps organise documents and questions before meeting a lawyer.
+Elder Care Navigator	AI that helps families compare elder care options.
+Inheritance Navigator	AI that helps heirs understand the basic steps and rights around an inheritance.
+College App Coach	AI that helps students plan and prepare university applications.
+Time Share Exit	AI that helps timeshare owners find legitimate ways out and avoid scams.
+Home Inspection Buddy	AI that builds a checklist and questions for inspecting a home before buying.
+New Parent Navigator	AI that helps new parents separate what they really need from what they don't.
+Grief Estate Helper	AI that helps families organise paperwork and tasks after a death in the family.
+Used Car Buyer Kit	AI that helps used-car buyers check information, ask questions and prepare to negotiate.
+School District Decoder	AI that helps parents look at schools by area based on what their child actually needs.
+New City Connector	AI that helps people who just moved find activities and like-minded people.
+Dad Friend Finder	AI that helps dads find friends and groups with a similar lifestyle.
+Widow Connection	AI that connects people who have lost a partner with others who understand.
+Remote Worker Hub	AI that helps remote workers find a local community and co-working friends.
+Empty Nest Reconnect	AI that helps parents whose children have left home find new activities and social circles.
+Introvert Connector	AI that helps introverts build friendships in a way that feels comfortable.
+New Mom Circle	AI that connects new mothers with others at the same stage.
+Divorce Rebuild	AI that helps recently divorced people build a new circle of friends and activities.
+Retiree Tribe	AI that helps retirees find groups, activities and new goals.
+Grief Companion	AI that connects people going through loss with others who understand.
+Sober Social Guide	AI that helps people who have stopped drinking find activities and friends that don't centre on alcohol.
+Neighborhood Bridge	AI that helps neighbours get to know each other and do things together.
+Hobby Mentor	AI that helps people starting a new hobby find a community and people who know it well.
+Mens Circle Finder	AI that helps men find groups where they can talk openly about life and feelings.
+Travel CompanionAI	AI that helps solo travellers find compatible travel companions.
+Career Pivot Crew	AI that connects people changing careers so they have company along the way.
+Chronic Illness Connect	AI that connects people with chronic illness with others who have similar experiences.
+Post College Compass	AI that helps new graduates build friendships and a social life after university.
+Expats Connect	AI that helps people living abroad find friends and community.
+Senior Tech Buddy	AI that matches older people with patient helpers who teach them technology.
+IEP Advocate	AI that helps parents understand special-education rights and processes for their child.
+Medicare Maze Guide	AI that compares public health-insurance plans for older people (the original is built on the US system).
+Gov Benefits Finder	AI that checks which government benefits or programmes you may be eligible for.
+Home Closing Review	AI that reads home purchase documents and points out what to ask before signing.
+Immigration Form Checker	AI that checks visa and immigration forms before you submit them.
+Tax Audit Shield	AI that explains letters from the tax authority and helps prepare a response.
+Nursing Home Bill Audit	AI that helps families check care-home bills for items that don't match the services received.
+Child Support Calculator	AI that gives a first estimate of child support based on income and expenses.
+Student Loan Optimizer	AI that finds a suitable way to repay student loans and checks for errors.
+Roommate Agreement Pro	AI that helps roommates agree on costs and house rules in writing.
+Financial Advisor Vetter	AI that checks a financial advisor's qualifications and background before you trust them.
+Daycare Inspector	AI that helps parents gather information and key questions before choosing a daycare.
+HOADoc Decoder	AI that summarises housing-association rules before you buy a house or condo.
+Unfair Dismissal Check	AI that helps employees make a first check of whether a dismissal followed the law.
+Private School Evaluator	AI that helps parents gather a fuller picture before choosing a private school.
+Pre Nup Fairness	AI that helps both partners understand what a prenuptial agreement means for them.
+Lab Test Decoder	AI that explains blood and lab results in plain language and prepares questions for the doctor.
+Auto Repair Verifier	AI that checks whether repairs a mechanic recommends are really needed.
+Surgery Second Opinion	AI that helps patients organise information and questions to get a second medical opinion.
+Apprenticeship Finder	AI that finds paid training and apprenticeship programmes.
+Pet Insurance Decoder	AI that compares pet-insurance cover in plain language.
+Utility Bill Auditor	AI that checks utility bills for anomalies and ways to save.
+Gig Worker Tax Coach	AI that helps freelancers and gig workers understand tax rules and prepare documents correctly.
+Summer Camp Vetter	AI that helps parents gather information and reviews before choosing a holiday camp.
+Rent To Own Decoder	AI that works out the real cost of a rent-to-own contract and compares alternatives.
+Cruise Fee Exposer	AI that adds up a cruise's extra fees so you see the full price before booking.
+College Savings Optimizer	AI that compares education savings plans to find one that suits the family.
+Buyer Agent Evaluator	AI that helps home buyers evaluate a buyer's agent and negotiate terms.
+Life Insurance Right	AI that estimates what type and amount of life insurance fits your situation.

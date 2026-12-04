@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- interview-v2. No ad/analytics tags in this build - see docs/DECISIONS.md. Indexing is controlled by the server (ALLOW_INDEXING). -->
+  <title>Yaru: หาไอเดียธุรกิจ AI ที่เหมาะกับคุณ</title>
+  <meta name="description" content="คุยกับผู้ช่วย AI สั้นๆ แล้วรับ 5 ไอเดียธุรกิจ AI ที่คัดจากลิสต์ของทีม Yaru พร้อมเหตุผลว่าทำไมถึงเหมาะกับคุณ" />
+  <link rel="icon" href="/favicon.png" />
+  <link rel="stylesheet" href="/styles.css?v=10" />
+</head>
+<body>
+  <div id="preview-banner" class="preview-banner" hidden></div>
+
+  <header class="topbar">
+    <a href="/" class="brand" aria-label="Yaru"><img src="/assets/yaru-logo-red.png" alt="Yaru" /></a>
+    <span class="caption">AI Idea Interview</span>
+    <div class="lang-toggle" role="group" aria-label="Language / ภาษา">
+      <button type="button" data-lang="th" aria-pressed="true" lang="th">ไทย</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Intro -->
+    <section id="intro" class="screen intro">
+      <div class="intro-text">
+        <p class="eyebrow" data-i18n="eyebrow"></p>
+        <h1 data-i18n-html="h1"></h1>
+        <p class="lead" data-i18n-html="lead"></p>
+        <ol class="steps">
+          <li><b>1</b><span data-i18n="step1"></span></li>
+          <li><b>2</b><span data-i18n="step2"></span></li>
+          <li><b>3</b><span data-i18n="step3"></span></li>
+        </ol>
+        <label class="consent" id="consent-row">
+          <input type="checkbox" id="consent" />
+          <span data-i18n-html="consent"></span>
+        </label>
+        <button id="start" class="btn btn-red" data-i18n="start" disabled></button>
+        <p id="intro-error" class="error" role="alert" hidden></p>
+        <p class="fineprint" data-i18n="fineprint"></p>
+      </div>
+      <figure class="intro-photo">
+        <img src="/assets/hero-will-leading-session.jpg" data-i18n-alt="photoAlt" alt="" />
+      </figure>
+    </section>
+
+    <!-- 2. Chat -->
+    <section id="chat" class="screen chat" hidden>
+      <div class="chat-card">
+        <div class="chat-head">
+          <div class="who"><img src="/assets/yaru-logo-red.png" alt="" /><div><b data-i18n="assistant"></b><span class="caption" data-i18n="assistantSub"></span></div></div>
+          <div class="progress" aria-live="polite"><span id="progress-text"></span><div class="bar"><i id="progress-bar"></i></div></div>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <div id="options" class="options" hidden></div>
+        <form id="composer" class="composer">
+          <textarea id="input" rows="2" data-i18n-placeholder="placeholder" data-i18n-aria="placeholder"></textarea>
+          <button type="submit" id="send" class="btn btn-red" data-i18n="send"></button>
+        </form>
+        <div class="chat-foot">
+          <span id="char-count" class="caption"></span>
+          <button id="finish" class="btn-link" data-i18n="finish" hidden></button>
+        </div>
+        <p id="chat-error" class="error" role="alert" hidden></p>
+      </div>
+    </section>
+
+    <!-- 3. Results -->
+    <section id="results" class="screen results" hidden>
+      <div id="loading" class="loading">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <p data-i18n="loading"></p>
+        <p class="caption" data-i18n="loadingSub"></p>
+      </div>
+      <div id="result-body" hidden>
+        <p class="eyebrow" data-i18n="resultsEyebrow"></p>
+        <h2 data-i18n="resultsH2"></h2>
+        <p id="summary" class="lead"></p>
+        <ol id="cards" class="cards"></ol>
+        <p class="caption source-note"><span data-i18n="sourceNote"></span></p>
+        <div class="result-actions">
+          <button id="download" class="btn btn-red" data-i18n="download"></button>
+          <button id="restart" class="btn btn-ghost" data-i18n="restart"></button>
+          <a id="workshop" class="btn btn-ghost" data-i18n="workshop" hidden></a>
+        </div>
+      </div>
+      <p id="results-error" class="error" role="alert" hidden></p>
+      <button id="retry-results" class="btn btn-red" data-i18n="retry" hidden></button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="/assets/yaru-logo-cream.png" alt="Yaru" />
+    <p class="caption"><span data-i18n="company"></span> · <a href="https://yaru.ai/privacy" data-privacy data-i18n="privacy"></a></p>
+  </footer>
+
+  <dialog id="privacy-dialog" class="privacy-dialog" aria-labelledby="privacy-title">
+    <h2 id="privacy-title" data-i18n="privacyTitle"></h2>
+    <div data-i18n-html="privacyBody"></div>
+    <div class="dialog-actions">
+      <button type="button" id="privacy-close" class="btn btn-red" data-i18n="privacyClose"></button>
+      <a class="btn btn-ghost" href="https://yaru.ai/privacy" target="_blank" rel="noopener" data-i18n="privacyFull"></a>
+    </div>
+  </dialog>
+
+  <dialog id="lead-dialog" class="privacy-dialog lead-dialog" aria-labelledby="lead-title">
+    <form id="lead-form" novalidate>
+      <h2 id="lead-title" data-i18n="leadTitle"></h2>
+      <p data-i18n="leadBody"></p>
+      <label class="field"><span data-i18n="leadName"></span>
+        <input type="text" id="lead-name" autocomplete="name" maxlength="80" required />
+      </label>
+      <label class="field"><span data-i18n="leadEmail"></span>
+        <input type="email" id="lead-email" autocomplete="email" inputmode="email" maxlength="254" required />
+      </label>
+      <!-- honeypot: hidden from people, bots tend to fill it -->
+      <label class="hp" aria-hidden="true">Website <input type="text" id="lead-website" tabindex="-1" autocomplete="off" /></label>
+      <label class="consent">
+        <input type="checkbox" id="lead-consent" />
+        <span><span id="lead-consent-text"></span> <a href="https://yaru.ai/privacy" target="_blank" rel="noopener" data-i18n="privacyShort"></a></span>
+      </label>
+      <p id="lead-error" class="error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="submit" id="lead-submit" class="btn btn-red" data-i18n="leadSubmit" disabled></button>
+        <button type="button" id="lead-cancel" class="btn btn-ghost" data-i18n="leadCancel"></button>
+      </div>
+    </form>
+    <div id="lead-done" hidden>
+      <h2 data-i18n="leadDoneTitle"></h2>
+      <p data-i18n="leadDoneBody"></p>
+      <div class="dialog-actions">
+        <a id="lead-again" class="btn btn-red" data-i18n="leadAgain"></a>
+        <button type="button" id="lead-close" class="btn btn-ghost" data-i18n="leadClose"></button>
+      </div>
+    </div>
+  </dialog>
+
+  <template id="card-tpl">
+    <li class="card">
+      <div class="rank"></div>
+      <div class="card-body">
+        <h3 class="title-main"></h3>
+        <p class="title-sub caption"></p>
+        <p class="what"></p>
+        <div class="why"><b data-i18n="why"></b><p class="reason"></p></div>
+        <div class="step"><b data-i18n="firstStep"></b><p class="first-step"></p></div>
+        <p class="chips"></p>
+      </div>
+    </li>
+  </template>
+  <script src="/app.js?v=10"></script>
+</body>
+</html>

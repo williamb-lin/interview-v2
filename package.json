@@ -1,0 +1,23 @@
+{
+  "name": "yaru-interview-v2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Yaru AI interview page (Thai): short chat, then 5 ideas from Yaru's vetted list. DRAFT - not live.",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev:mock": "node dev/run-mock.js",
+    "snapshot": "python3 -I scripts/snapshot_ideas.py",
+    "sample": "node scripts/sample-interview.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "express": "^4.22.3",
+    "pdfkit": "^0.17.2"
+  }
+}
